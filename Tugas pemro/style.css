@@ -1,0 +1,126 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: #eef2ff;
+    display: flex;
+    justify-content: center;
+    padding-top: 50px;
+}
+
+.card {
+    width: 700px;
+    background: white;
+    padding: 30px;
+    border: 3px solid black; 
+}
+
+h1 {
+    text-align: center;
+    color: black; 
+    font-weight: bold; 
+    margin-bottom: 25px;
+}
+
+h2 {
+    margin-top: 25px;
+    margin-bottom: 15px;
+    color: black; 
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+label {
+    font-weight: bold;
+    color: black; 
+}
+
+input, select {
+    padding: 12px;
+    border: 1px solid black; 
+    border-radius: 0px; 
+    font-size: 16px;
+}
+   
+button {
+    padding: 10px 14px;
+    border: 2px solid black; 
+    background: #4f46e5;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #4338ca;
+}
+
+li {
+    list-style: none;
+    align-items: center;
+    margin-bottom: 15px;
+    background: #f8fafc;
+    padding: 15px;
+    border: 2px solid black; 
+    display: flex;
+    justify-content: space-between;
+}
+
+.hapus {
+    background: #ef4444;
+}
+
+.hapus:hover {
+    background: #dc2626;
+}
+
+.info {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.nama {
+    font-size: 18px;
+    font-weight: bold;
+    color: black;
+}
+
+/* --- INI YANG BERUBAH KAPTEN --- */
+.pengerjaan {
+    color: orange;
+    font-weight: bold;
+}
+
+.selesai {
+    color: green;
+    font-weight: bold;
+}
+/* ------------------------------- */
+
+.aksi {
+    display: flex;
+    gap: 10px;
+}
+
+.edit {
+    background: orange;
+}
+
+.edit:hover {
+    background: darkorange;
+}
